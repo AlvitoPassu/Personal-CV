@@ -8,6 +8,7 @@ const ENDPOINTS = {
   subjects: "subjects",
   education: "education",
   skills: "skills",
+  positions: "positions",
   contact: "contact",
   hobbies: "hobbies",
   socials: "socials"
