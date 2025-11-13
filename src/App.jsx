@@ -4,6 +4,7 @@ import HeroSection from "./components/sections/HeroSection";
 import SubjectsSection from "./components/sections/SubjectsSection";
 import EducationSection from "./components/sections/EducationSection";
 import SkillsSection from "./components/sections/SkillsSection";
+import PositionsSection from "./components/sections/PositionsSection";
 import ContactSection from "./components/sections/ContactSection";
 import HobbiesSection from "./components/sections/HobbiesSection";
 import PageFooter from "./components/layout/PageFooter";
@@ -28,6 +29,7 @@ function App() {
     subjects,
     education,
     skills,
+    positions,
     contact,
     hobbies,
     socials
@@ -41,6 +43,7 @@ function App() {
         <SubjectsSection subjects={subjects} />
         <EducationSection education={education} />
         <SkillsSection skills={skills} />
+        <PositionsSection positions={positions} />
         <ContactSection contact={contact} />
         <HobbiesSection hobbies={hobbies} />
         <PageFooter socials={socials} name={profile?.name} />

@@ -8,7 +8,7 @@
     "availability": "Open for collaboration & freelance projects",
     "avatarUrl": "https://i.imgur.com/E6L35S5.jpeg",
     "cta": {
-      "label": "Hubungi Saya",
+      "label": "Contact Me",
       "url": "#contact"
     }
   },
@@ -17,6 +17,7 @@
     { "href": "subjects", "label": "Favourite Subjects" },
     { "href": "education", "label": "Education" },
     { "href": "skills", "label": "Skills" },
+    { "href": "positions", "label": "Positions" },
     { "href": "contact", "label": "Contact" },
     { "href": "hobbies", "label": "Hobbies" }
   ],
@@ -26,51 +27,51 @@
       "title": "Front-End Development",
       "subtitle": "Fundamentals of JavaScript",
       "period": "Aug 2024 – Present",
-      "description": "Menguatkan pemahaman mengenai ekosistem JavaScript modern, mulai dari konsep DOM hingga pattern komponen di React untuk membangun aplikasi web interaktif."
+      "description": "Strengthening understanding of the modern JavaScript ecosystem, from DOM concepts to component patterns in React, to build interactive web applications."
     },
     {
       "id": 2,
       "title": "Computer Programming",
       "subtitle": "Structured Programming Concepts",
       "period": "Aug 2023 – Dec 2023",
-      "description": "Menguasai konsep dasar pemrograman seperti struktur kontrol, fungsi, dan problem solving yang menjadi fondasi dalam menulis kode yang bersih dan dapat dirawat."
+      "description": "Mastering fundamental programming concepts such as control structures, functions, and problem-solving, which serve as the foundation for writing clean and maintainable code."
     },
     {
       "id": 3,
       "title": "Web Design",
       "subtitle": "Design Thinking & UI Principles",
       "period": "Aug 2024 – Present",
-      "description": "Mempelajari prinsip UI/UX untuk menerjemahkan ide menjadi layout visual yang efektif dengan mempertimbangkan hirarki informasi, tipografi, dan responsivitas."
+      "description": "Learning UI/UX principles to translate ideas into effective visual layouts by considering information hierarchy, typography, and responsiveness."
     }
   ],
   "education": [
     {
       "id": 1,
-      "school": "Universitas Klabat",
+      "school": "Klabat University",
       "program": "Informatics - BSc in Computer Science",
       "period": "2023 – Present",
-      "description": "Mengembangkan kemampuan analisis, pemrograman, dan kolaborasi melalui berbagai proyek perangkat lunak dan riset teknologi."
+      "description": "Developing analytical, programming, and collaboration skills through various software projects and technology research."
     },
     {
       "id": 2,
-      "school": "SMA Labschool UNTAD Palu",
+      "school": "Labschool Senior High School, Tadulako University, Palu",
       "program": "Science Major",
       "period": "2020 – 2023",
-      "description": "Memperkuat kemampuan logika, disiplin belajar, dan kepemimpinan melalui organisasi sekolah serta proyek kelompok."
+      "description": "Strengthening logical thinking, learning discipline, and leadership skills through school organizations and group projects."
     },
     {
         "id": 3,
-        "school": "SMP Perguruan Advent Palu",
+        "school": "Advent School Palu Junior High School",
         "program": "General Major",
         "period": "2017 – 2020",
-        "description": "Mengembangkan kemampuan akademin, disiplin belajar, dan kepemimpinan melalui organisasi sekolah serta proyek kelompok."
+        "description": "Developing academic ability, learning discipline, and leadership skills through school organizations and group projects."
     },
     {
         "id": 4,
-        "school": "SDN 018 Bulili",
+        "school": "Public Elementary School 018 Bulili",
         "program": "General Major",
         "period": "2011 – 2017",
-        "description": "Membangun dasar pengetahuan umum, keterampilan sosial, serta semangat belajar melalui proses pendidikan di sekolah dasar."
+        "description": "Building a foundation of general knowledge, social skills, and a passion for learning through the elementary education process."
     }
   ],
   "skills": [
@@ -79,6 +80,48 @@
     { "id": 3, "name": "JavaScript (ES6+)", "level": 70 },
     { "id": 4, "name": "React & Component Architecture", "level": 65 },
     { "id": 5, "name": "Python", "level": 75 }
+  ],
+  "positions": [
+    {
+      "id": 1,
+      "title": "President Voice of Computer Science Choir",
+      "organization": "Voice of Computer Science Choir",
+      "scope": "Internal Campus",
+      "period": "2025 – Present",
+      "description": "Coordinating choir activities as a means of spiritual ministry, guiding members in their faith growth, and presenting uplifting praises that glorify the name of God."
+    },
+    {
+      "id": 2,
+      "title": "End-of-Semester Service Leader, Voice of Computer Science Choir",
+      "organization": "Voice of Computer Science Choir",
+      "scope": "Internal Campus",
+      "period": "2024",
+      "description": "Leading and coordinating end-of-semester services as an expression of gratitude to God by preparing the choir team, liturgy, and meaningful worship for all members."
+    },
+    {
+      "id": 3,
+      "title": "Multimedia Team, Seventh-day Adventist Church Maesa Congregation",
+      "organization": "Palu Seventh-day Adventist Church",
+      "scope": "External",
+      "period": "2020 – Present",
+      "description": "Serving in the church’s multimedia ministry by being responsible for documentation, visual presentations, and technical support during worship to creatively and meaningfully support the spreading of God’s Word."
+    },
+    {
+        "id": 4,
+        "title": "Youth Leader, Seventh-day Adventist Church Maesa Congregation, Palu",
+        "organization": "Palu Seventh-day Adventist Church",
+        "scope": "External",
+        "period": "2021 – 2022",
+        "description": "Leading and mentoring the church youth in spiritual, social, and ministry activities with the goal of nurturing faith, Christian character, and a spirit of unity in serving God."
+    },
+    {
+        "id": 5,
+        "title": "Deputy Youth Leader, Central Sulawesi Mission Field, Seventh-day Adventist Church",
+        "organization": "Seventh-day Adventist Church, Central Sulawesi Mission Field",
+        "scope": "External",
+        "period": "2022 – 2023",
+        "description": "Assisting the leader in directing and coordinating youth activities at the regional level, fostering spiritual growth, and strengthening the spirit of service and unity among the church’s young people."
+    }
   ],
   "contact": {
     "birthday": "23 November 2004",
