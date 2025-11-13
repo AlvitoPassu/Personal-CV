@@ -1,0 +1,125 @@
+{
+  "profile": {
+    "name": "Alvito Karunia Passu",
+    "brand": "Alvito CV",
+    "tagline": "Informatics Student & Front-End Enthusiast",
+    "summary": "Computer science student with a passion for crafting engaging user interfaces and well-structured front-end architecture. Focused on translating complex requirements into intuitive digital experiences.",
+    "location": "Palu, Indonesia",
+    "availability": "Open for collaboration & freelance projects",
+    "avatarUrl": "https://i.imgur.com/E6L35S5.jpeg",
+    "cta": {
+      "label": "Hubungi Saya",
+      "url": "#contact"
+    }
+  },
+  "navigation": [
+    { "href": "hero", "label": "Beranda" },
+    { "href": "subjects", "label": "Favourite Subjects" },
+    { "href": "education", "label": "Education" },
+    { "href": "skills", "label": "Skills" },
+    { "href": "contact", "label": "Contact" },
+    { "href": "hobbies", "label": "Hobbies" }
+  ],
+  "subjects": [
+    {
+      "id": 1,
+      "title": "Front-End Development",
+      "subtitle": "Fundamentals of JavaScript",
+      "period": "Aug 2024 – Present",
+      "description": "Menguatkan pemahaman mengenai ekosistem JavaScript modern, mulai dari konsep DOM hingga pattern komponen di React untuk membangun aplikasi web interaktif."
+    },
+    {
+      "id": 2,
+      "title": "Computer Programming",
+      "subtitle": "Structured Programming Concepts",
+      "period": "Aug 2023 – Dec 2023",
+      "description": "Menguasai konsep dasar pemrograman seperti struktur kontrol, fungsi, dan problem solving yang menjadi fondasi dalam menulis kode yang bersih dan dapat dirawat."
+    },
+    {
+      "id": 3,
+      "title": "Web Design",
+      "subtitle": "Design Thinking & UI Principles",
+      "period": "Aug 2024 – Present",
+      "description": "Mempelajari prinsip UI/UX untuk menerjemahkan ide menjadi layout visual yang efektif dengan mempertimbangkan hirarki informasi, tipografi, dan responsivitas."
+    }
+  ],
+  "education": [
+    {
+      "id": 1,
+      "school": "Universitas Klabat",
+      "program": "Informatics - BSc in Computer Science",
+      "period": "2023 – Present",
+      "description": "Mengembangkan kemampuan analisis, pemrograman, dan kolaborasi melalui berbagai proyek perangkat lunak dan riset teknologi."
+    },
+    {
+      "id": 2,
+      "school": "SMA Labschool UNTAD Palu",
+      "program": "Science Major",
+      "period": "2020 – 2023",
+      "description": "Memperkuat kemampuan logika, disiplin belajar, dan kepemimpinan melalui organisasi sekolah serta proyek kelompok."
+    },
+    {
+        "id": 3,
+        "school": "SMP Perguruan Advent Palu",
+        "program": "General Major",
+        "period": "2017 – 2020",
+        "description": "Mengembangkan kemampuan akademin, disiplin belajar, dan kepemimpinan melalui organisasi sekolah serta proyek kelompok."
+    },
+    {
+        "id": 4,
+        "school": "SDN 018 Bulili",
+        "program": "General Major",
+        "period": "2011 – 2017",
+        "description": "Membangun dasar pengetahuan umum, keterampilan sosial, serta semangat belajar melalui proses pendidikan di sekolah dasar."
+    }
+  ],
+  "skills": [
+    { "id": 1, "name": "HTML & Semantic Markup", "level": 85 },
+    { "id": 2, "name": "CSS / Tailwind CSS", "level": 80 },
+    { "id": 3, "name": "JavaScript (ES6+)", "level": 70 },
+    { "id": 4, "name": "React & Component Architecture", "level": 65 },
+    { "id": 5, "name": "Python", "level": 75 }
+  ],
+  "contact": {
+    "birthday": "23 November 2004",
+    "fullName": "Alvito Karunia Passu",
+    "phone": "+62 813-4386-0415",
+    "email": "s22310493@student.unklab.ac.id",
+    "address": "Palu, Sulawesi Tengah, Indonesia"
+  },
+  "hobbies": [
+    {
+      "id": 1,
+      "description": "Listening to music playlists"
+    },
+    {
+      "id": 2,
+      "description": "Playing Badminton"
+    },
+    {
+      "id": 3,
+      "description": "Playing games like Football Manager"
+    },
+    {
+        "id": 4,
+        "description": "Sing with my choir Voice of Computer Science"
+    }
+  ],
+  "socials": [
+    {
+      "id": 1,
+      "label": "Facebook",
+      "short": "FB",
+      "variant": "facebook",
+      "url": "https://www.facebook.com/alvito.passu.9?locale=id_ID"
+    },
+    {
+      "id": 2,
+      "label": "Instagram",
+      "short": "IG",
+      "variant": "instagram",
+      "url": "https://www.instagram.com/vitopassu/"
+    }
+  ]
+}
+
